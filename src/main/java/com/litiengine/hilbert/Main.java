@@ -14,7 +14,7 @@ public class Main {
 
         Game.init(args);
 
-        Resources.load("game.litidata");
+        Resources.load("hilbert.litidata");
 
         HotelLogic.init();
 
