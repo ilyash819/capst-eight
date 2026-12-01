@@ -14,7 +14,7 @@ public class Main {
 
         Game.init(args);
 
-        Resources.load("game.litidata");
+        Resources.load("hilbert.litidata");
 
         HotelLogic.init();
 
@@ -22,7 +22,7 @@ public class Main {
         ICamera camera = Game.world().camera();
         camera.setFocus(315,710);
 
-        Game.graphics().setBaseRenderScale(1.7f);
+        Game.graphics().setBaseRenderScale(3f);
 
         Game.start();
         Game.world().loadEnvironment("infinite_map");
