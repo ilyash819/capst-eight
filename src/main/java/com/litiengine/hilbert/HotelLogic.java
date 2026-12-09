@@ -1,7 +1,6 @@
 package com.litiengine.hilbert;
 
 import de.gurkenlabs.litiengine.Game;
-import de.gurkenlabs.litiengine.entities.Action;
 import de.gurkenlabs.litiengine.entities.Spawnpoint;
 import de.gurkenlabs.litiengine.entities.Trigger;
 import de.gurkenlabs.litiengine.graphics.Camera;
@@ -16,7 +15,7 @@ import java.awt.event.KeyEvent;
 
 public final class HotelLogic {
 
-    private static Timer kickOutTimer = new Timer(10 * 1000, new ActionListener() {
+    private static final Timer kickOutTimer = new Timer(10 * 1000, new ActionListener() {
         @Override
         public void actionPerformed(ActionEvent e) {
             kickOutPlayer();
