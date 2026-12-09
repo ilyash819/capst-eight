@@ -1,4 +1,4 @@
-Tue Dec 01 09:32:40 EST 2026 Main Update Loop threw an exception:
+Wed Dec 09 08:17:39 EST 2026 Main Update Loop threw an exception:
 java.lang.NullPointerException: Cannot invoke "de.gurkenlabs.litiengine.graphics.ICamera.getViewport()" because the return value of "de.gurkenlabs.litiengine.environment.GameWorld.camera()" is null
 	at de.gurkenlabs.litiengine.environment.Environment.render(Environment.java:2240)
 	at de.gurkenlabs.litiengine.environment.Environment.render(Environment.java:2084)
