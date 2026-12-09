@@ -12,6 +12,8 @@ public class TopHatGuy extends Creature {
 
     private static TopHatGuy instance;
     private static int roomKey = 2;
+    private static int sleep;
+    private static int nutrition;
 
     public TopHatGuy() {
         super("tophatguy");
@@ -26,6 +28,10 @@ public class TopHatGuy extends Creature {
 
     public static int getRoomKey() {
         return roomKey;
+    }
+
+    public static void setRoomKey(int newRoomKey) {
+        roomKey = newRoomKey;
     }
 
     @Override

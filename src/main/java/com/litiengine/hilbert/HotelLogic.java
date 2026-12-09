@@ -16,13 +16,37 @@ import java.awt.event.KeyEvent;
 
 public final class HotelLogic {
 
-    private Timer kickOutTimer = new Timer(60 * 1000, new ActionListener() {
+    private static Timer kickOutTimer = new Timer(10 * 1000, new ActionListener() {
         @Override
         public void actionPerformed(ActionEvent e) {
-
+            kickOutPlayer();
         }
     });
     private HotelLogic() {
+    }
+
+
+    public static void kickOutPlayer() {
+        //stop/interupt player from doing anything
+
+        //spawn player outside room
+        TopHatGuy.instance().setLocation(96+128*(TopHatGuy.getRoomKey()-1), 512);
+        //change room key to next room
+        changeHilbertRoom();
+
+        //calculate next delay
+        setNewTimer();
+    }
+
+    public static void changeHilbertRoom() {
+        int oldRoomKey = TopHatGuy.getRoomKey();
+
+        TopHatGuy.setRoomKey(oldRoomKey+1);
+    }
+
+    public static void setNewTimer() {
+        int oldDelay = kickOutTimer.getDelay();
+        kickOutTimer.setDelay(oldDelay + 10 * 1000);
     }
 
     public static void init() {
@@ -52,6 +76,8 @@ public final class HotelLogic {
                 });
                 Game.world().environment().add(doorTrigger);
             }
+
+            kickOutTimer.start();
         });
 
 
