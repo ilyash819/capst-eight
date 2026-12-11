@@ -11,7 +11,7 @@ import de.gurkenlabs.litiengine.physics.*;
 public class TopHatGuy extends Creature {
 
     private static TopHatGuy instance;
-    private static int roomKey = 2;
+    private static int roomKey = 1;
     private static int sleep;
     private static int nutrition;
 
