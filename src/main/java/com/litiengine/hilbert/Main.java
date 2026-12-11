@@ -25,6 +25,6 @@ public class Main {
         Game.graphics().setBaseRenderScale(3f);
 
         Game.start();
-        Game.world().loadEnvironment("infinite_map");
+        Game.world().loadEnvironment("draft_infinite_map");
     }
 }

@@ -238,3 +238,13 @@ java.lang.IllegalArgumentException: 1334.0 > -342.0
 	at de.gurkenlabs.litiengine.GameLoop.process(GameLoop.java:87)
 	at de.gurkenlabs.litiengine.UpdateLoop.run(UpdateLoop.java:57)
 
+Dec 11, 2026 8:27:33 AM de.gurkenlabs.litiengine.environment.tilemap.xml.TmxMap checkVersion
+WARNING: Tiled version 1.12.2 of map "draft_infinite_map" is greater than the supported version 1.10.x. Some features may not work.
+Dec 11, 2026 8:28:43 AM de.gurkenlabs.litiengine.environment.tilemap.xml.TmxMap checkVersion
+WARNING: Tiled version 1.12.2 of map "draft_infinite_map" is greater than the supported version 1.10.x. Some features may not work.
+Dec 11, 2026 8:31:05 AM de.gurkenlabs.litiengine.environment.tilemap.xml.TmxMap checkVersion
+WARNING: Tiled version 1.12.2 of map "draft_infinite_map" is greater than the supported version 1.10.x. Some features may not work.
+Dec 11, 2026 8:31:52 AM de.gurkenlabs.litiengine.environment.tilemap.xml.TmxMap checkVersion
+WARNING: Tiled version 1.12.2 of map "draft_infinite_map" is greater than the supported version 1.10.x. Some features may not work.
+Dec 11, 2026 8:34:23 AM de.gurkenlabs.litiengine.environment.tilemap.xml.TmxMap checkVersion
+WARNING: Tiled version 1.12.2 of map "draft_infinite_map" is greater than the supported version 1.10.x. Some features may not work.

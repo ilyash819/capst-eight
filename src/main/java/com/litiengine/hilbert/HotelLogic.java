@@ -61,19 +61,44 @@ public final class HotelLogic {
                 spawn.spawn(TopHatGuy.instance());
 
 
-            for (int i = 1;i <= 4;i++) {
+            for (int i = 0;i < 10;i+=2) {
+                Spawnpoint s = new Spawnpoint(32+64*i, 0);
+                Door d = new Door("door");
+                s.spawn(d);
+
                 Trigger doorTrigger = new Trigger(Trigger.TriggerActivation.INTERACT, "door "+i, "open_door");
-                doorTrigger.setLocation(96+128*(i-1), 512);
+                doorTrigger.setLocation(d.getX(), 0);
                 doorTrigger.setWidth(32);
-                doorTrigger.setHeight(32);
+                doorTrigger.setHeight(64);
                 doorTrigger.addActivatedListener(event -> {                                                             //what to do when trigger is activated
                     Trigger enterRoomTrigger = new Trigger(Trigger.TriggerActivation.COLLISION, "enter_room");
                     enterRoomTrigger.setLocation(doorTrigger.getX(), 480);
                     enterRoomTrigger.setWidth(32);
                     enterRoomTrigger.setHeight(32);
-                    System.out.println(doorTrigger.getName() + " activated");                                                       //temporary to test
+                    d.toggleDoor();
+                    System.out.println(doorTrigger.getName() + " activated " + d.getDoorStateString());
+
                 });
                 Game.world().environment().add(doorTrigger);
+
+                s = new Spawnpoint(64+64*i, 384);
+                Door d2 = new Door("door");
+                s.spawn(d2);
+
+                Trigger doorTrigger2 = new Trigger(Trigger.TriggerActivation.INTERACT, "door "+(i+1), "open_door");
+                doorTrigger2.setLocation(d2.getX(), 384-32);
+                doorTrigger2.setWidth(32);
+                doorTrigger2.setHeight(64);
+                doorTrigger2.addActivatedListener(event -> {                                                             //what to do when trigger is activated
+                    Trigger enterRoomTrigger = new Trigger(Trigger.TriggerActivation.COLLISION, "enter_room");
+                    enterRoomTrigger.setLocation(doorTrigger2.getX(), 480);
+                    enterRoomTrigger.setWidth(32);
+                    enterRoomTrigger.setHeight(32);
+                    d2.toggleDoor();
+                    System.out.println(doorTrigger2.getName() + " activated " + d2.getDoorStateString());
+
+                });
+                Game.world().environment().add(doorTrigger2);
             }
 
             kickOutTimer.start();
