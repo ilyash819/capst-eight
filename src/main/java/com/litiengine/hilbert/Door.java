@@ -4,8 +4,6 @@ import de.gurkenlabs.litiengine.Game;
 import de.gurkenlabs.litiengine.entities.*;
 import de.gurkenlabs.litiengine.graphics.*;
 import de.gurkenlabs.litiengine.graphics.animation.*;
-import de.gurkenlabs.litiengine.resources.Resources;
-
 
 import java.awt.Color;
 @AnimationInfo(spritePrefix = "prop")
@@ -13,8 +11,9 @@ import java.awt.Color;
 public class Door extends Prop {
     private boolean doorClosed = true;
     private Animation openDoor;
-    public Door(String doorName) {
-        super(doorName);
+
+    public Door(String spriteSheetName) {
+        super(spriteSheetName);
         System.out.println("Door constructed!");
         onRendered(rl -> {
             rl.getGraphics().setColor(Color.CYAN);
